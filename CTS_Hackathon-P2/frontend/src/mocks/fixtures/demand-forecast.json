@@ -1,0 +1,15 @@
+{
+  "items": [
+    { "skuId": "SKU-0001", "skuCode": "SKU-0001", "styleName": "Classic Cotton Shirt - Blue S", "category": "Tops", "region": "DC01", "period": "2026-08-17", "previousDemand": 487, "forecastQuantity": 512, "growthPct": 5.1, "confidence": 0.82, "confidenceLabel": "HIGH", "season": "AW26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0002", "skuCode": "SKU-0002", "styleName": "Slim Fit Jeans - Indigo 32", "category": "Jeans", "region": "DC01", "period": "2026-08-17", "previousDemand": 923, "forecastQuantity": 889, "growthPct": -3.7, "confidence": 0.75, "confidenceLabel": "HIGH", "season": "AW26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0003", "skuCode": "SKU-0003", "styleName": "Linen Summer Dress - Ivory M", "category": "Dresses", "region": "DC02", "period": "2026-08-17", "previousDemand": 341, "forecastQuantity": 298, "growthPct": -12.6, "confidence": 0.61, "confidenceLabel": "MEDIUM", "season": "SS26", "overrideQuantity": 320, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0004", "skuCode": "SKU-0004", "styleName": "Wool Blend Blazer - Charcoal L", "category": "Outerwear", "region": "DC03", "period": "2026-08-17", "previousDemand": 218, "forecastQuantity": 241, "growthPct": 10.6, "confidence": 0.88, "confidenceLabel": "HIGH", "season": "AW26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0005", "skuCode": "SKU-0005", "styleName": "Polyester Track Jacket - Black XL", "category": "Sportswear", "region": "DC01", "period": "2026-08-17", "previousDemand": 672, "forecastQuantity": 701, "growthPct": 4.3, "confidence": 0.79, "confidenceLabel": "HIGH", "season": "AW26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0006", "skuCode": "SKU-0006", "styleName": "Denim Skirt - Light Wash XS", "category": "Skirts", "region": "DC04", "period": "2026-08-17", "previousDemand": 156, "forecastQuantity": 143, "growthPct": -8.3, "confidence": 0.54, "confidenceLabel": "MEDIUM", "season": "SS26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0007", "skuCode": "SKU-0007", "styleName": "Cotton Blend Hoodie - Navy XXL", "category": "Tops", "region": "DC05", "period": "2026-08-17", "previousDemand": 834, "forecastQuantity": 867, "growthPct": 4.0, "confidence": 0.83, "confidenceLabel": "HIGH", "season": "AW26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" },
+    { "skuId": "SKU-0008", "skuCode": "SKU-0008", "styleName": "Silk Blouse - Emerald S", "category": "Tops", "region": "DC02", "period": "2026-08-17", "previousDemand": 89, "forecastQuantity": 76, "growthPct": -14.6, "confidence": 0.42, "confidenceLabel": "LOW", "season": "SS26", "overrideQuantity": null, "modelName": "XGBoost", "modelVersion": "v1.0" }
+  ],
+  "total": 250,
+  "page": 1,
+  "pageSize": 50
+}

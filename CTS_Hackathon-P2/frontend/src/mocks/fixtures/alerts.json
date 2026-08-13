@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "alertId": 1,
+      "alertType": "MATERIAL_SHORTAGE",
+      "severity": "CRITICAL",
+      "title": "Denim shortage — 5,959 m deficit",
+      "description": "M03 Denim requirement 31,649 m vs 8,734 m eligible supplier capacity. 28% coverage.",
+      "affectedEntityType": "MATERIAL_DEMAND",
+      "affectedEntityId": "DEM-0105",
+      "recommendedAction": "Expedite from SUP-042 or accept partial fulfilment. Consider air freight.",
+      "status": "OPEN",
+      "createdAt": "2026-08-12T08:00:00Z",
+      "deepLink": "/materials"
+    },
+    {
+      "alertId": 2,
+      "alertType": "CAPACITY_EXCEEDED",
+      "severity": "HIGH",
+      "title": "PLANT03 overloaded — 104% utilisation",
+      "description": "Jeans & Trousers category at PLANT03 exceeds planned capacity for week of 2026-08-17.",
+      "affectedEntityType": "PLANT",
+      "affectedEntityId": "PLANT03",
+      "recommendedAction": "Shift 1,200 units to PLANT05 (skill rating 4.2, 18% spare capacity).",
+      "status": "OPEN",
+      "createdAt": "2026-08-11T14:30:00Z",
+      "deepLink": "/sop"
+    },
+    {
+      "alertId": 3,
+      "alertType": "SUPPLIER_RISK_EXCEEDED",
+      "severity": "HIGH",
+      "title": "SUP-017 delay probability 72% — Elastic Webbing",
+      "description": "XGBoost classifier predicts 72% probability of delayed delivery for M21 Elastic Webbing.",
+      "affectedEntityType": "SUPPLIER",
+      "affectedEntityId": "SUP-017",
+      "recommendedAction": "Reallocate 40% volume to SUP-063 (+8% unit cost, −54pp delay risk).",
+      "status": "OPEN",
+      "createdAt": "2026-08-12T06:15:00Z",
+      "deepLink": "/suppliers"
+    },
+    {
+      "alertId": 4,
+      "alertType": "SAFETY_STOCK_BREACH",
+      "severity": "MEDIUM",
+      "title": "3 SKUs below safety stock — DC02",
+      "description": "SKU-0042 (Cotton Shirt), SKU-0187 (Linen Dress), SKU-0219 (Wool Blend Jacket) below minimum stock level.",
+      "affectedEntityType": "DC",
+      "affectedEntityId": "DC02",
+      "recommendedAction": "Expedite replenishment from PLANT01. ETA 4 days.",
+      "status": "ACKNOWLEDGED",
+      "createdAt": "2026-08-10T09:45:00Z",
+      "deepLink": "/sop"
+    },
+    {
+      "alertId": 5,
+      "alertType": "DEMAND_UNMET",
+      "severity": "MEDIUM",
+      "title": "Forecast bias +2.8% — possible over-production risk",
+      "description": "Current model bias +2.8% vs incumbent +7.1%. Systematic over-forecast on Tops category.",
+      "affectedEntityType": "CATEGORY",
+      "affectedEntityId": "TOPS",
+      "recommendedAction": "Review Tops category overrides. Reduce planned production by 800 units.",
+      "status": "OPEN",
+      "createdAt": "2026-08-09T11:00:00Z",
+      "deepLink": "/demand"
+    }
+  ],
+  "total": 5,
+  "page": 1,
+  "pageSize": 50
+}

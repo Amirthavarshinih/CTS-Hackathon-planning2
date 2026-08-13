@@ -1,0 +1,9 @@
+{
+  "items": [
+    { "modelName": "demand_forecast_v1", "modelVersion": "v1.0", "modelType": "regression",      "trainedAt": "2026-08-01T02:00:00Z", "datasetSplit": "test", "nSamples": 1000, "accuracy": null, "precision": null, "recall": null, "f1Score": null, "rocAuc": null, "confusionMatrix": { "tp": 0, "fp": 0, "tn": 0, "fn": 0 }, "prCurve": [], "featureImportance": [{"feature": "lag_1", "importance": 0.28}, {"feature": "lag_2", "importance": 0.19}, {"feature": "roll_mean_4", "importance": 0.16}], "baselines": [] },
+    { "modelName": "delay_classifier_v1","modelVersion": "v1.0", "modelType": "classification",  "trainedAt": "2026-08-01T02:00:00Z", "datasetSplit": "test", "nSamples": 11946,"accuracy": 0.812,"precision": 0.784,"recall": 0.831,"f1Score": 0.807,"rocAuc": 0.874, "confusionMatrix": { "tp": 3891, "fp": 1068, "tn": 3284, "fn": 798 }, "prCurve": [], "featureImportance": [{"feature": "supplier_risk_score", "importance": 0.212}], "baselines": [] }
+  ],
+  "total": 2,
+  "page": 1,
+  "pageSize": 50
+}

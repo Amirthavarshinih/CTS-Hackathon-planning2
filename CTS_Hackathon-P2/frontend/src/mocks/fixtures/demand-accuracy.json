@@ -1,0 +1,17 @@
+{
+  "modelComparison": [
+    { "modelName": "Naive (Last Week)",       "mae": 27.4, "rmse": 38.1, "wape": 0.2561, "bias": 0.091,  "isSelected": false, "isBaseline": true  },
+    { "modelName": "Moving Average (4wk)",    "mae": 25.1, "rmse": 34.9, "wape": 0.2347, "bias": 0.063,  "isSelected": false, "isBaseline": true  },
+    { "modelName": "Seasonal Naive",          "mae": 26.9, "rmse": 37.4, "wape": 0.2512, "bias": 0.082,  "isSelected": false, "isBaseline": true  },
+    { "modelName": "ETS (damped, no season)", "mae": 23.8, "rmse": 33.2, "wape": 0.2221, "bias": 0.044,  "isSelected": false, "isBaseline": false },
+    { "modelName": "Random Forest",           "mae": 21.3, "rmse": 29.8, "wape": 0.1986, "bias": 0.031,  "isSelected": false, "isBaseline": false },
+    { "modelName": "XGBoost",                 "mae": 19.7, "rmse": 27.4, "wape": 0.1842, "bias": 0.028,  "isSelected": true,  "isBaseline": false },
+    { "modelName": "Incumbent (shipped)",     "mae": 25.9, "rmse": 36.2, "wape": 0.2336, "bias": 0.071,  "isSelected": false, "isBaseline": true  }
+  ],
+  "currentWape": 0.1842,
+  "currentBias": 0.028,
+  "currentMae": 19.7,
+  "currentRmse": 27.4,
+  "incumbentWape": 0.2336,
+  "incumbentBias": 0.071
+}

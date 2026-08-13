@@ -1,0 +1,12 @@
+{
+  "items": [
+    { "plantId": "PLANT01", "plantName": "Bengaluru Garment Unit",   "location": "Bengaluru, KA", "category": "Tops",      "maximumCapacity": 12000, "currentLoad": 9840,  "availableCapacity": 2160,  "utilisationPct": 0.82, "status": "AVAILABLE",  "skillRating": 4.8, "specialisationWeight": 0.35 },
+    { "plantId": "PLANT02", "plantName": "Chennai Apparel Hub",      "location": "Chennai, TN",   "category": "Dresses",   "maximumCapacity": 8500,  "currentLoad": 7735,  "availableCapacity": 765,   "utilisationPct": 0.91, "status": "NEAR_FULL",  "skillRating": 4.5, "specialisationWeight": 0.28 },
+    { "plantId": "PLANT03", "plantName": "Tirupur Knitting Works",   "location": "Tirupur, TN",   "category": "Jeans",     "maximumCapacity": 10000, "currentLoad": 10400, "availableCapacity": -400,  "utilisationPct": 1.04, "status": "OVERLOADED", "skillRating": 4.2, "specialisationWeight": 0.30 },
+    { "plantId": "PLANT04", "plantName": "Mumbai Fashion Centre",    "location": "Mumbai, MH",    "category": "Outerwear", "maximumCapacity": 6000,  "currentLoad": 4320,  "availableCapacity": 1680,  "utilisationPct": 0.72, "status": "AVAILABLE",  "skillRating": 4.6, "specialisationWeight": 0.22 },
+    { "plantId": "PLANT05", "plantName": "Surat Textile Park",       "location": "Surat, GJ",     "category": "Sportswear","maximumCapacity": 9000,  "currentLoad": 7920,  "availableCapacity": 1080,  "utilisationPct": 0.88, "status": "NEAR_FULL",  "skillRating": 3.9, "specialisationWeight": 0.25 }
+  ],
+  "total": 10,
+  "page": 1,
+  "pageSize": 50
+}

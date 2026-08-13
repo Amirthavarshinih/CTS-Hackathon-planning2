@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "conflictId": 1,
+      "conflictType": "MATERIAL_SHORTAGE",
+      "severity": "CRITICAL",
+      "owningDepartment": "PROCUREMENT",
+      "affectedEntityType": "MATERIAL_DEMAND",
+      "affectedEntityId": "DEM-0105",
+      "affectedEntityName": "M21 Elastic Webbing — PLANT05",
+      "description": "Required 31,649 m of M21 Elastic Webbing. Eligible supplier capacity: 8,734 m (27.6% coverage). Cannot fully satisfy demand by 2026-09-08.",
+      "quantifiedGap": 22915,
+      "gapUnit": "metres",
+      "recommendedAction": "Accept partial fulfilment (8,734 m) from SUP-063 and SUP-019. Escalate remaining gap or reduce production plan for affected SKUs.",
+      "suggestedScenarioId": 2,
+      "status": "OPEN"
+    },
+    {
+      "conflictId": 2,
+      "conflictType": "CAPACITY_EXCEEDED",
+      "severity": "HIGH",
+      "owningDepartment": "PRODUCTION",
+      "affectedEntityType": "PLANT",
+      "affectedEntityId": "PLANT03",
+      "affectedEntityName": "Tirupur Knitting Works",
+      "description": "PLANT03 Jeans & Trousers line utilisation at 104% for week 2026-08-17. 400 units exceed maximum capacity.",
+      "quantifiedGap": 400,
+      "gapUnit": "units",
+      "recommendedAction": "Shift 400 units of Jeans production to PLANT05 (spare capacity 1,080 units, skill rating 3.9).",
+      "suggestedScenarioId": 5,
+      "status": "OPEN"
+    },
+    {
+      "conflictId": 3,
+      "conflictType": "SUPPLIER_RISK_EXCEEDED",
+      "severity": "HIGH",
+      "owningDepartment": "PROCUREMENT",
+      "affectedEntityType": "SUPPLIER",
+      "affectedEntityId": "SUP-017",
+      "affectedEntityName": "SUP-017 — M21 Elastic Webbing",
+      "description": "SUP-017 delay probability 72% (LIKELY_LATE). Portfolio weighted risk 38.7 vs tolerance 30. Concentration in HIGH-risk suppliers for this material.",
+      "quantifiedGap": 8.7,
+      "gapUnit": "risk points",
+      "recommendedAction": "Reallocate 40% volume from SUP-017 to SUP-063 (+₹18,400 cost, −54pp delay risk, 6 days earlier delivery).",
+      "suggestedScenarioId": 2,
+      "status": "OPEN"
+    }
+  ],
+  "total": 3,
+  "page": 1,
+  "pageSize": 50
+}

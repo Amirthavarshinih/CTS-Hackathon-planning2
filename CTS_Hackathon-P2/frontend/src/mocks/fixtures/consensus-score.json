@@ -1,0 +1,18 @@
+{
+  "sopPlanId": 1,
+  "consensusScore": 0.86,
+  "lockThreshold": 0.85,
+  "lockEligible": false,
+  "blockingReasons": [
+    "Procurement score below 80% with 2 open CRITICAL/HIGH conflicts",
+    "1 critical conflict unresolved: MATERIAL_SHORTAGE on DEM-0105"
+  ],
+  "departments": [
+    { "department": "SALES",         "score": 0.92, "constraintSatisfaction": 0.95, "kpiAttainment": 0.91, "approvalState": "APPROVED",     "blockingConflicts": 0, "comment": "Demand plan approved. Forecast accuracy above 80%." },
+    { "department": "MERCHANDISING", "score": 0.89, "constraintSatisfaction": 0.88, "kpiAttainment": 0.90, "approvalState": "CONDITIONAL",  "blockingConflicts": 0, "comment": "Conditional on resolution of Linen dress shortage before lock." },
+    { "department": "PRODUCTION",    "score": 0.88, "constraintSatisfaction": 0.86, "kpiAttainment": 0.91, "approvalState": "APPROVED",     "blockingConflicts": 0, "comment": "PLANT03 overload flagged; shift to PLANT05 accepted." },
+    { "department": "PROCUREMENT",   "score": 0.76, "constraintSatisfaction": 0.70, "kpiAttainment": 0.82, "approvalState": "PENDING",      "blockingConflicts": 2, "comment": null },
+    { "department": "INVENTORY",     "score": 0.94, "constraintSatisfaction": 0.96, "kpiAttainment": 0.92, "approvalState": "APPROVED",     "blockingConflicts": 0, "comment": "Safety stock breach SKU-0042 being addressed." },
+    { "department": "LOGISTICS",     "score": 0.81, "constraintSatisfaction": 0.78, "kpiAttainment": 0.84, "approvalState": "APPROVED",     "blockingConflicts": 1, "comment": "PLANT03→DC02 lane near capacity." }
+  ]
+}

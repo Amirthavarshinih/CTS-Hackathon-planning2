@@ -1,0 +1,22 @@
+{
+  "planId": 1,
+  "planVersion": "v3",
+  "planningPeriod": "Aug 2026",
+  "planStatus": "UNDER_REVISION",
+  "feasibility": "PARTIAL",
+  "feasibilityChecks": [
+    { "checkName": "MATERIAL",    "passed": true,  "message": "All critical materials covered", "failingEntities": [] },
+    { "checkName": "DELIVERY",   "passed": true,  "message": "94.3% of orders on-time",        "failingEntities": [] },
+    { "checkName": "PRODUCTION", "passed": true,  "message": "Plant capacity within limits",   "failingEntities": [] },
+    { "checkName": "INVENTORY",  "passed": false, "message": "3 SKUs below safety stock",      "failingEntities": ["SKU-0042", "SKU-0187", "SKU-0219"] },
+    { "checkName": "RISK",       "passed": true,  "message": "Portfolio risk within tolerance", "failingEntities": [] }
+  ],
+  "consensusScore": 0.86,
+  "forecastWape": 0.1842,
+  "forecastBias": 0.028,
+  "demandFulfilmentPct": 0.942,
+  "totalSupplyChainCost": 7252951,
+  "openConflicts": 3,
+  "criticalConflicts": 1,
+  "capacityUtilisationPct": 0.82
+}

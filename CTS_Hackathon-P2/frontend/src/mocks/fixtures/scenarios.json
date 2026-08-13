@@ -1,0 +1,13 @@
+{
+  "items": [
+    { "scenarioId": 1, "scenarioName": "Normal Planning",         "description": "Baseline — no adjustments.", "demandChangePct": 0,   "productionCapacityChangePct": 0,   "supplierCapacityChangePct": 0,   "leadTimeAdjustmentDays": 0 },
+    { "scenarioId": 2, "scenarioName": "Supplier Disruption",     "description": "Key suppliers unavailable (SC-02 data).", "demandChangePct": 0, "productionCapacityChangePct": 0, "supplierCapacityChangePct": -100, "leadTimeAdjustmentDays": 0 },
+    { "scenarioId": 3, "scenarioName": "Demand Spike +20%",       "description": "20% demand uplift across all SKUs (SC-03).", "demandChangePct": 20, "productionCapacityChangePct": 0, "supplierCapacityChangePct": 0, "leadTimeAdjustmentDays": 0 },
+    { "scenarioId": 4, "scenarioName": "Lead-Time Increase +5d",  "description": "All supplier lead times +5 days (SC-04).", "demandChangePct": 0, "productionCapacityChangePct": 0, "supplierCapacityChangePct": 0, "leadTimeAdjustmentDays": 5 },
+    { "scenarioId": 5, "scenarioName": "Capacity Reduction −30%", "description": "Supplier capacity reduced 30% (SC-05).", "demandChangePct": 0, "productionCapacityChangePct": -15, "supplierCapacityChangePct": -30, "leadTimeAdjustmentDays": 0 },
+    { "scenarioId": 6, "scenarioName": "Combined Disruption",     "description": "Disruption + demand spike (SC-06).", "demandChangePct": 20, "productionCapacityChangePct": -15, "supplierCapacityChangePct": -30, "leadTimeAdjustmentDays": 5 }
+  ],
+  "total": 6,
+  "page": 1,
+  "pageSize": 50
+}

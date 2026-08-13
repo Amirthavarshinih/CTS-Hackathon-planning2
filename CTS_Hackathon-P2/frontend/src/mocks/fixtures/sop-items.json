@@ -1,0 +1,15 @@
+{
+  "items": [
+    { "sopPlanItemId": 1,  "skuId": "SKU-0001", "skuCode": "SKU-0001", "styleName": "Classic Cotton Shirt - Blue S",      "category": "Tops",      "plantId": "PLANT01", "forecastDemand": 512,  "currentInventory": 180, "plantCapacity": 600,  "plannedProduction": 380, "availableSupply": 560,  "supplyGap": 48,    "status": "HEALTHY",   "coverageWeeks": 4.2 },
+    { "sopPlanItemId": 2,  "skuId": "SKU-0002", "skuCode": "SKU-0002", "styleName": "Slim Fit Jeans - Indigo 32",         "category": "Jeans",     "plantId": "PLANT03", "forecastDemand": 889,  "currentInventory": 94,  "plantCapacity": 1000, "plannedProduction": 820, "availableSupply": 914,  "supplyGap": 25,    "status": "HEALTHY",   "coverageWeeks": 3.8 },
+    { "sopPlanItemId": 3,  "skuId": "SKU-0003", "skuCode": "SKU-0003", "styleName": "Linen Summer Dress - Ivory M",       "category": "Dresses",   "plantId": "PLANT02", "forecastDemand": 320,  "currentInventory": 42,  "plantCapacity": 350,  "plannedProduction": 240, "availableSupply": 282,  "supplyGap": -38,   "status": "SHORTAGE",  "coverageWeeks": 2.1 },
+    { "sopPlanItemId": 4,  "skuId": "SKU-0004", "skuCode": "SKU-0004", "styleName": "Wool Blend Blazer - Charcoal L",     "category": "Outerwear", "plantId": "PLANT05", "forecastDemand": 241,  "currentInventory": 310, "plantCapacity": 300,  "plannedProduction": 120, "availableSupply": 430,  "supplyGap": 189,   "status": "SURPLUS",   "coverageWeeks": 7.8 },
+    { "sopPlanItemId": 5,  "skuId": "SKU-0005", "skuCode": "SKU-0005", "styleName": "Polyester Track Jacket - Black XL",  "category": "Sportswear","plantId": "PLANT01", "forecastDemand": 701,  "currentInventory": 88,  "plantCapacity": 800,  "plannedProduction": 640, "availableSupply": 728,  "supplyGap": 27,    "status": "HEALTHY",   "coverageWeeks": 3.9 },
+    { "sopPlanItemId": 6,  "skuId": "SKU-0006", "skuCode": "SKU-0006", "styleName": "Denim Skirt - Light Wash XS",        "category": "Skirts",    "plantId": "PLANT03", "forecastDemand": 143,  "currentInventory": 18,  "plantCapacity": 200,  "plannedProduction": 100, "availableSupply": 118,  "supplyGap": -25,   "status": "SHORTAGE",  "coverageWeeks": 1.9 },
+    { "sopPlanItemId": 7,  "skuId": "SKU-0042", "skuCode": "SKU-0042", "styleName": "Basic Cotton Tee - White M",         "category": "Tops",      "plantId": "PLANT01", "forecastDemand": 1240, "currentInventory": 22,  "plantCapacity": 1500, "plannedProduction": 1180,"availableSupply": 1202, "supplyGap": -38,   "status": "SHORTAGE",  "coverageWeeks": 0.8 },
+    { "sopPlanItemId": 8,  "skuId": "SKU-0187", "skuCode": "SKU-0187", "styleName": "Linen Maxi Dress - Beige L",         "category": "Dresses",   "plantId": "PLANT02", "forecastDemand": 198,  "currentInventory": 11,  "plantCapacity": 250,  "plannedProduction": 170, "availableSupply": 181,  "supplyGap": -17,   "status": "SHORTAGE",  "coverageWeeks": 0.6 }
+  ],
+  "total": 250,
+  "page": 1,
+  "pageSize": 50
+}

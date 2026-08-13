@@ -1,0 +1,15 @@
+{
+  "sopPlanId": 1,
+  "planName": "AW26 Aug Planning Cycle",
+  "planVersion": "v3",
+  "planningPeriod": "2026-08",
+  "status": "UNDER_REVISION",
+  "totalForecastDemand": 284720,
+  "totalAvailableInventory": 97340,
+  "totalPlannedProduction": 201580,
+  "totalSupplyGap": -14800,
+  "capacityUtilisationPct": 0.82,
+  "productsInShortage": 18,
+  "productsInSurplus": 31,
+  "lockedAt": null
+}
